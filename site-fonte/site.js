@@ -7,12 +7,12 @@ const zap=t=>open(`https://wa.me/${L.whats}?text=${encodeURIComponent(t)}`,"_bla
 
 /* tema */
 const dark=matchMedia("(prefers-color-scheme: dark)");
-function sync(){const c=root.dataset.theme||"system",d=c==="dark"||(c==="system"&&dark.matches);
+function sync(){const c=root.dataset.theme||"light",d=c==="dark"||(c==="system"&&dark.matches);
   $('meta[name="theme-color"]').content=d?"#151310":"#f4f1ed";
   $$("[data-set-theme]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.setTheme===c))}
-function pinta(c){if(c==="light"||c==="dark")root.dataset.theme=c;else delete root.dataset.theme;sync()}
+function pinta(c){if(c==="system"||c==="dark")root.dataset.theme=c;else delete root.dataset.theme;sync()}
 $$("[data-set-theme]").forEach(b=>b.onclick=e=>{const c=b.dataset.setTheme;
-  try{c==="system"?localStorage.removeItem("theme"):localStorage.setItem("theme",c)}catch{}
+  try{c==="light"?localStorage.removeItem("theme"):localStorage.setItem("theme",c)}catch{}
   e.detail>0&&!calmo.matches&&document.startViewTransition?document.startViewTransition(()=>pinta(c)):pinta(c)});
 dark.addEventListener("change",sync);sync();
 

@@ -15,7 +15,7 @@ def ic(n):
     return f'<svg viewBox="0 0 24 24" aria-hidden="true">{d}</svg>'
 def selo(t): return f'<p class="selo">{t}</p>'
 def link(h, t): return f'<a class="link" href="{h}">{t}{ic("seta")}</a>'
-TEMA = '<div class="tema" role="group" aria-label="Tema">' + "".join(f'<button type="button" data-set-theme="{k}">{v}</button>' for k, v in (("system","Sistema"),("light","Claro"),("dark","Escuro"))) + "</div>"
+TEMA = '<div class="tema" role="group" aria-label="Tema">' + "".join(f'<button type="button" data-set-theme="{k}">{v}</button>' for k, v in (("light","Claro"),("dark","Escuro"),("system","Sistema"))) + "</div>"
 
 def card(s, r, h="h3", eager=False):
     p = P[s]; l = "" if eager else ' loading="lazy"'
@@ -37,9 +37,9 @@ def page(path, title, desc, body, cls="", hero=False):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f4f1ed">
-<script>document.documentElement.classList.add("js");try{{const t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}}catch{{}}</script>
+<script>document.documentElement.classList.add("js");try{{const t=localStorage.getItem("theme");if(t==="system"||t==="dark")document.documentElement.dataset.theme=t}}catch{{}}</script>
 <link rel="icon" href="{r}img/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=DM+Sans:wght@300..600&family=Instrument+Serif:ital@0;1&display=swap">

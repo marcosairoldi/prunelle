@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;
+:root{color-scheme:only light;/* claro e o padrao; escuro so se a pessoa escolher */
 --bg:light-dark(#f4f1ed,#151310);--alt:light-dark(#e9e3db,#1e1b17);--sup:light-dark(#fbf9f7,#1b1815);
 --fg:light-dark(#231f1a,#efeae3);--mut:light-dark(#675d4f,#b0a695);--lin:light-dark(#d8d0c5,#38322a);
 --ouro:light-dark(#80601f,#d3b069);--btn:light-dark(#80601f,#d3b069);--btn-h:light-dark(#6a4f18,#e0c285);--btn-t:light-dark(#fff,#1b150a);
@@ -6,7 +6,7 @@
 --ser:"Instrument Serif",Georgia,"Times New Roman",serif;--san:"DM Sans",ui-sans-serif,system-ui,sans-serif;--mon:"DM Mono",ui-monospace,Consolas,monospace;
 --g:clamp(20px,4vw,64px);--vao:clamp(80px,11vw,168px);
 --out:cubic-bezier(.23,1,.32,1);--dra:cubic-bezier(.32,.72,0,1)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=system]{color-scheme:light dark}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
 body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--san);-webkit-font-smoothing:antialiased;overflow-x:clip}
