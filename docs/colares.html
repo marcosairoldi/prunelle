@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colares | Prunelle Semijoias</title>
+<meta name="description" content="Correntes e chokers, do delicado ao marcante.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f1ed">
+<script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=DM+Sans:wght@300..600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="" data-raiz="">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<button class="ico" type="button" data-abre="menu" aria-haspopup="dialog" aria-label="Abrir menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+<a class="logo" href="index.html" aria-label="Prunelle, página inicial"></a>
+<button class="ico" type="button" data-abre="sacola" aria-haspopup="dialog" aria-label="Abrir sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12.5H4L5 8Z"/><path d="M8.5 10V7a3.5 3.5 0 0 1 7 0v3"/></svg><span class="conta" hidden></span></button>
+</header>
+<main id="conteudo">
+<div class="pg-topo"><h1>Colares</h1><p>Correntes e chokers, do delicado ao marcante.</p></div>
+<div class="loja"><form class="filtros" aria-label="Filtros"><details open><summary>Filtrar</summary><fieldset><legend>Tipo</legend><label><input type="checkbox" name="cat" value="aneis">Anéis</label><label><input type="checkbox" name="cat" value="brincos">Brincos</label><label><input type="checkbox" name="cat" value="colares" checked>Colares</label><label><input type="checkbox" name="cat" value="pulseiras">Pulseiras</label></fieldset><fieldset><legend>Preço</legend><label><input type="checkbox" name="faixa" value="1">Até R$ 129</label><label><input type="checkbox" name="faixa" value="2">De R$ 130 a R$ 199</label><label><input type="checkbox" name="faixa" value="3">Acima de R$ 200</label><label><input type="checkbox" name="faixa" value="v">Pelo WhatsApp</label></fieldset><fieldset><legend>Acabamento</legend><label><input type="checkbox" name="acab" value="liso">Liso</label><label><input type="checkbox" name="acab" value="pedras">Com pedras</label></fieldset><fieldset><legend>Linha</legend><label><input type="checkbox" name="linha" value="noble">Noble, masculina</label></fieldset></details></form>
+<div><div class="loja-b"><p id="qtd" role="status"></p><button type="button" class="limpa" hidden>Limpar filtros</button><label class="ord">Ordenar<select id="ordem"><option value="">Destaques</option><option value="c">Menor preço</option><option value="d">Maior preço</option></select></label></div>
+<ul class="grade" id="lista"><li class="card" data-cat="aneis" data-faixa="3" data-acab="liso" data-linha="fem" data-preco="259">
+<a href="produto/anel-duas-gotas.html"><span class="foto"><img src="img/anel-duas-gotas-1.webp" alt="Anel Duas Gotas" width="900" height="1125"><img class="b" src="img/anel-duas-gotas-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Duas Gotas</h2><span class="preco">R$ 259,00</span></a></li><li class="card" data-cat="brincos" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="189">
+<a href="produto/brinco-goutte.html"><span class="foto"><img src="img/brinco-goutte-1.webp" alt="Brinco Goutte" width="900" height="1125"><img class="b" src="img/brinco-goutte-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Brinco Goutte</h2><span class="preco">R$ 189,00</span></a></li><li class="card" data-cat="colares" data-faixa="3" data-acab="liso" data-linha="fem" data-preco="298">
+<a href="produto/choker-laminada.html"><span class="foto"><img src="img/choker-laminada-1.webp" alt="Choker Laminada" width="900" height="1125"><img class="b" src="img/choker-laminada-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Choker Laminada</h2><span class="preco">R$ 298,00</span></a></li><li class="card" data-cat="pulseiras" data-faixa="3" data-acab="liso" data-linha="fem" data-preco="219">
+<a href="produto/pulseira-luxo.html"><span class="foto"><img src="img/pulseira-luxo-1.webp" alt="Pulseira Luxo" width="900" height="1125" loading="lazy"><img class="b" src="img/pulseira-luxo-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Luxo</h2><span class="preco">R$ 219,00</span></a></li><li class="card" data-cat="brincos" data-faixa="1" data-acab="pedras" data-linha="fem" data-preco="129">
+<a href="produto/brinco-soleil.html"><span class="foto"><img src="img/brinco-soleil-1.webp" alt="Brinco Soleil" width="900" height="1125" loading="lazy"><img class="b" src="img/brinco-soleil-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Brinco Soleil</h2><span class="preco">R$ 129,00</span></a></li><li class="card" data-cat="aneis" data-faixa="2" data-acab="pedras" data-linha="fem" data-preco="198">
+<a href="produto/anel-celeste.html"><span class="foto"><img src="img/anel-celeste-1.webp" alt="Anel Celeste" width="900" height="1125" loading="lazy"><img class="b" src="img/anel-celeste-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Celeste</h2><span class="preco">R$ 198,00</span></a></li><li class="card" data-cat="colares" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="139">
+<a href="produto/corrente-coracao-liso.html"><span class="foto"><img src="img/corrente-coracao-liso-1.webp" alt="Corrente Coração Liso" width="900" height="1125" loading="lazy"></span>
+<h2>Corrente Coração Liso</h2><span class="preco">R$ 139,00</span></a></li><li class="card" data-cat="pulseiras" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="179">
+<a href="produto/bracelete-harmonie.html"><span class="foto"><img src="img/bracelete-harmonie-1.webp" alt="Bracelete Harmonie" width="900" height="1125" loading="lazy"></span>
+<h2>Bracelete Harmonie</h2><span class="preco">R$ 179,00</span></a></li><li class="card" data-cat="aneis" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="179">
+<a href="produto/anel-lien.html"><span class="foto"><img src="img/anel-lien-1.webp" alt="Anel Lien" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Lien</h2><span class="preco">R$ 179,00</span></a></li><li class="card" data-cat="brincos" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="159">
+<a href="produto/argola-tubo.html"><span class="foto"><img src="img/argola-tubo-1.webp" alt="Argola Tubo" width="900" height="1125" loading="lazy"></span>
+<h2>Argola Tubo</h2><span class="preco">R$ 159,00</span></a></li><li class="card" data-cat="colares" data-faixa="3" data-acab="liso" data-linha="fem" data-preco="389">
+<a href="produto/choker-elo-torcido.html"><span class="foto"><img src="img/choker-elo-torcido-1.webp" alt="Choker de Elo Torcido" width="900" height="1125" loading="lazy"><img class="b" src="img/choker-elo-torcido-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Choker de Elo Torcido</h2><span class="preco">R$ 389,00</span></a></li><li class="card" data-cat="pulseiras" data-faixa="2" data-acab="pedras" data-linha="fem" data-preco="139">
+<a href="produto/pulseira-coracao-esticadinho.html"><span class="foto"><img src="img/pulseira-coracao-esticadinho-1.webp" alt="Pulseira Coração Esticadinho Cravejado" width="900" height="1125" loading="lazy"><img class="b" src="img/pulseira-coracao-esticadinho-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Coração Esticadinho Cravejado</h2><span class="preco">R$ 139,00</span></a></li><li class="card" data-cat="brincos" data-faixa="1" data-acab="liso" data-linha="fem" data-preco="98">
+<a href="produto/brinco-maille.html"><span class="foto"><img src="img/brinco-maille-1.webp" alt="Brinco Maille" width="900" height="1125" loading="lazy"></span>
+<h2>Brinco Maille</h2><span class="preco">R$ 98,00</span></a></li><li class="card" data-cat="aneis" data-faixa="1" data-acab="liso" data-linha="fem" data-preco="129">
+<a href="produto/anel-oval.html"><span class="foto"><img src="img/anel-oval-1.webp" alt="Anel Oval" width="900" height="1125" loading="lazy"><img class="b" src="img/anel-oval-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Oval</h2><span class="preco">R$ 129,00</span></a></li><li class="card" data-cat="colares" data-faixa="3" data-acab="liso" data-linha="fem" data-preco="298">
+<a href="produto/corrente-elo-trabalhado.html"><span class="foto"><img src="img/corrente-elo-trabalhado-1.webp" alt="Corrente Elo Trabalhado 3x1" width="900" height="1125" loading="lazy"><img class="b" src="img/corrente-elo-trabalhado-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Corrente Elo Trabalhado 3x1</h2><span class="preco">R$ 298,00</span></a></li><li class="card" data-cat="aneis" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="198">
+<a href="produto/anel-flor.html"><span class="foto"><img src="img/anel-flor-1.webp" alt="Anel Flor" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Flor</h2><span class="preco">R$ 198,00</span></a></li><li class="card" data-cat="brincos" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="169">
+<a href="produto/brinco-flor.html"><span class="foto"><img src="img/brinco-flor-1.webp" alt="Brinco Flor" width="900" height="1125" loading="lazy"></span>
+<h2>Brinco Flor</h2><span class="preco">R$ 169,00</span></a></li><li class="card" data-cat="brincos" data-faixa="1" data-acab="pedras" data-linha="fem" data-preco="109">
+<a href="produto/argola-grume-cravejada.html"><span class="foto"><img src="img/argola-grume-cravejada-1.webp" alt="Argola Grume Cravejada" width="900" height="1125" loading="lazy"><img class="b" src="img/argola-grume-cravejada-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Argola Grume Cravejada</h2><span class="preco">R$ 109,00</span></a></li><li class="card" data-cat="brincos" data-faixa="1" data-acab="pedras" data-linha="fem" data-preco="79">
+<a href="produto/argola-cravejada-grande.html"><span class="foto"><img src="img/argola-cravejada-grande-1.webp" alt="Argola Cravejada Grande" width="900" height="1125" loading="lazy"><img class="b" src="img/argola-cravejada-grande-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Argola Cravejada Grande</h2><span class="preco">R$ 79,00</span></a></li><li class="card" data-cat="pulseiras" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="189">
+<a href="produto/pulseira-laminada-diamantada.html"><span class="foto"><img src="img/pulseira-laminada-diamantada-1.webp" alt="Pulseira Laminada Diamantada" width="900" height="1125" loading="lazy"><img class="b" src="img/pulseira-laminada-diamantada-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Laminada Diamantada</h2><span class="preco">R$ 189,00</span></a></li><li class="card" data-cat="pulseiras" data-faixa="2" data-acab="liso" data-linha="fem" data-preco="159">
+<a href="produto/pulseira-torcida-diamantada.html"><span class="foto"><img src="img/pulseira-torcida-diamantada-1.webp" alt="Pulseira Torcida Diamantada" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Torcida Diamantada</h2><span class="preco">R$ 159,00</span></a></li><li class="card" data-cat="aneis" data-faixa="1" data-acab="liso" data-linha="fem" data-preco="89">
+<a href="produto/anel-mini-coracoes.html"><span class="foto"><img src="img/anel-mini-coracoes-1.webp" alt="Anel Mini Corações" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Mini Corações</h2><span class="preco">R$ 89,00</span></a></li><li class="card" data-cat="aneis" data-faixa="1" data-acab="pedras" data-linha="fem" data-preco="79">
+<a href="produto/anel-lumiere.html"><span class="foto"><img src="img/anel-lumiere-1.webp" alt="Anel Lumière" width="900" height="1125" loading="lazy"><img class="b" src="img/anel-lumiere-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Lumière</h2><span class="preco">R$ 79,00</span></a></li><li class="card" data-cat="aneis" data-faixa="1" data-acab="liso" data-linha="fem" data-preco="69">
+<a href="produto/anel-torcido.html"><span class="foto"><img src="img/anel-torcido-1.webp" alt="Anel Torcido" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Torcido</h2><span class="preco">R$ 69,00</span></a></li><li class="card" data-cat="aneis" data-faixa="v" data-acab="pedras" data-linha="fem" data-preco="99999">
+<a href="produto/anel-aurora.html"><span class="foto"><img src="img/anel-aurora-1.webp" alt="Anel Aurora" width="900" height="1125" loading="lazy"><img class="b" src="img/anel-aurora-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Aurora</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="aneis" data-faixa="v" data-acab="liso" data-linha="fem" data-preco="99999">
+<a href="produto/anel-duo.html"><span class="foto"><img src="img/anel-duo-1.webp" alt="Anel Duo" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Duo</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="aneis" data-faixa="v" data-acab="liso" data-linha="fem" data-preco="99999">
+<a href="produto/anel-croissant.html"><span class="foto"><img src="img/anel-croissant-1.webp" alt="Anel Croissant" width="900" height="1125" loading="lazy"><img class="b" src="img/anel-croissant-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Anel Croissant</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="brincos" data-faixa="v" data-acab="liso" data-linha="fem" data-preco="99999">
+<a href="produto/brinco-gala.html"><span class="foto"><img src="img/brinco-gala-1.webp" alt="Brinco Gala" width="900" height="1125" loading="lazy"><img class="b" src="img/brinco-gala-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Brinco Gala</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="pulseiras" data-faixa="v" data-acab="liso" data-linha="noble" data-preco="99999">
+<a href="produto/pulseira-masculina-elo-longo.html"><span class="foto"><img src="img/pulseira-masculina-elo-longo-1.webp" alt="Pulseira Masculina Elo Longo" width="900" height="1125" loading="lazy"><img class="b" src="img/pulseira-masculina-elo-longo-2.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Masculina Elo Longo</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="pulseiras" data-faixa="v" data-acab="liso" data-linha="noble" data-preco="99999">
+<a href="produto/pulseira-masculina-6x2.html"><span class="foto"><img src="img/pulseira-masculina-6x2-1.webp" alt="Pulseira Masculina 6x2" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Masculina 6x2</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="pulseiras" data-faixa="v" data-acab="liso" data-linha="noble" data-preco="99999">
+<a href="produto/pulseira-masculina-3x1.html"><span class="foto"><img src="img/pulseira-masculina-3x1-1.webp" alt="Pulseira Masculina 3x1" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Masculina 3x1</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li><li class="card" data-cat="pulseiras" data-faixa="v" data-acab="liso" data-linha="noble" data-preco="99999">
+<a href="produto/pulseira-masculina-grume-dupla.html"><span class="foto"><img src="img/pulseira-masculina-grume-dupla-1.webp" alt="Pulseira Masculina Grume Dupla" width="900" height="1125" loading="lazy"></span>
+<h2>Pulseira Masculina Grume Dupla</h2><span class="preco semp">Preço pelo WhatsApp</span></a></li></ul>
+<div class="vazio" hidden><p>Nenhuma peça com essa combinação.</p><button type="button" class="btn vaz limpa2">Limpar filtros</button></div></div></div><section class="news faixa"><div><h2>Fique por perto</h2><p>Receba lançamentos e condições da semana direto no seu WhatsApp.</p></div>
+<form data-zap="Oi, Prunelle! Quero receber as novidades. Meu nome é {nome}."><label>Seu nome<input name="nome" autocomplete="given-name" required maxlength="60"></label><button class="btn" type="submit">Quero receber</button></form></section>
+</main>
+<footer class="rodape">
+<div class="rod-marca"><span class="logo" role="img" aria-label="Prunelle"></span><p>Refletindo beleza, iluminando olhares.</p></div>
+<nav aria-label="Rodapé"><div><h2>Coleção</h2><ul><li><a href="aneis.html">Anéis</a></li><li><a href="brincos.html">Brincos</a></li><li><a href="colares.html">Colares</a></li><li><a href="pulseiras.html">Pulseiras</a></li><li><a href="colecao.html">Ver tudo</a></li></ul></div>
+<div><h2>Prunelle</h2><ul><li><a href="sobre.html">Sobre</a></li><li><a href="journal/index.html">Journal</a></li><li><a href="contato.html">Contato</a></li><li><a href="https://www.instagram.com/prunellesemijoias/">Instagram</a></li></ul></div>
+<div><h2>Ajuda</h2><ul><li><a href="ajuda/entrega-e-pagamento.html">Entrega e pagamento</a></li><li><a href="ajuda/garantia.html">Garantia</a></li><li><a href="journal/como-cuidar-das-suas-semijoias.html">Cuidados</a></li><li><a href="ajuda/privacidade.html">Privacidade</a></li></ul></div></nav>
+<div class="rod-fim"><p>© Prunelle Semijoias</p><div class="tema" role="group" aria-label="Tema"><button type="button" data-set-theme="system">Sistema</button><button type="button" data-set-theme="light">Claro</button><button type="button" data-set-theme="dark">Escuro</button></div></div>
+</footer>
+<dialog id="menu" class="gaveta esq" aria-label="Menu"><div class="gav-in">
+<button class="ico fecha" type="button" data-fecha aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+<nav aria-label="Principal"><ul class="nav-g"><li><a href="colecao.html">Coleção</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="journal/index.html">Journal</a></li><li><a href="contato.html">Contato</a></li></ul>
+<ul class="nav-p"><li><a href="aneis.html">Anéis</a></li><li><a href="brincos.html">Brincos</a></li><li><a href="colares.html" aria-current="page">Colares</a></li><li><a href="pulseiras.html">Pulseiras</a></li></ul></nav>
+<div class="feat"><h2>Em destaque</h2><ul><li><a href="produto/anel-duas-gotas.html"><img src="img/anel-duas-gotas-1.webp" alt="" width="900" height="1125" loading="lazy"><span>Anel Duas Gotas</span></a></li><li><a href="produto/brinco-soleil.html"><img src="img/brinco-soleil-1.webp" alt="" width="900" height="1125" loading="lazy"><span>Brinco Soleil</span></a></li><li><a href="produto/choker-laminada.html"><img src="img/choker-laminada-1.webp" alt="" width="900" height="1125" loading="lazy"><span>Choker Laminada</span></a></li><li><a href="produto/pulseira-luxo.html"><img src="img/pulseira-luxo-1.webp" alt="" width="900" height="1125" loading="lazy"><span>Pulseira Luxo</span></a></li></ul></div></div></dialog>
+<dialog id="sacola" class="gaveta dir" aria-label="Sacola"><div class="gav-in">
+<div class="sac-topo"><h2>Sua sacola</h2><button class="ico" type="button" data-fecha aria-label="Fechar sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+<div id="sac-corpo"></div></div></dialog>
+<script src="produtos.js"></script><script src="site.js"></script>
+</body></html>
